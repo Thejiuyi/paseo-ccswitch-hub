@@ -1,0 +1,19 @@
+{
+  "id": "paseo-ccswitch-hub",
+  "name": "CC-Switch Hub",
+  "description": "Connects Paseo to the local CC-Switch Bridge API v1 for coordinated provider and account switching (including CodeBuddy CLI and daily check-in), proxy routing status, and DSH profile and plugin isolation.",
+  "translations": {
+    "zh": {
+      "name": "CC-Switch 协同中心",
+      "description": "连接本机 CC-Switch Bridge API v1，统一协同切换供应商与账号（含 CodeBuddy CLI 切号与每日签到）、查看代理路由状态以及管理 DSH 档案与插件隔离。"
+    },
+    "zh-CN": {
+      "name": "CC-Switch 协同中心",
+      "description": "连接本机 CC-Switch Bridge API v1，统一协同切换供应商与账号（含 CodeBuddy CLI 切号与每日签到）、查看代理路由状态以及管理 DSH 档案与插件隔离。"
+    }
+  },
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.23.0"
+  }
+}
